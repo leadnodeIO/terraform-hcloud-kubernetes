@@ -1215,7 +1215,7 @@ variable "talos_extra_remote_manifests" {
 # Talos Backup
 variable "talos_backup_version" {
   type        = string
-  default     = "v0.1.0-beta.3-3-g38dad7c"
+  default     = "v0.1.0" # https://github.com/siderolabs/talos-backup
   description = "Specifies the version of Talos Backup to be used in generated machine configurations."
 }
 
@@ -1258,7 +1258,7 @@ variable "talos_backup_s3_prefix" {
 variable "talos_backup_s3_path_style" {
   type        = bool
   default     = false
-  description = "Use path style S3 for Talos Backup. Set this to false if you have another s3 like endpoint such as minio."
+  description = "Use path-style S3 URLs for Talos Backup (bucket in the path instead of the hostname). Most self-hosted S3-compatible endpoints such as MinIO need this set to true."
 }
 
 variable "talos_backup_s3_access_key" {
